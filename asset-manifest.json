@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/new-proizvod/static/css/main.c56ec546.css",
+    "main.js": "/new-proizvod/static/js/main.fe0e91bd.js",
+    "index.html": "/new-proizvod/index.html",
+    "main.c56ec546.css.map": "/new-proizvod/static/css/main.c56ec546.css.map",
+    "main.fe0e91bd.js.map": "/new-proizvod/static/js/main.fe0e91bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c56ec546.css",
+    "static/js/main.fe0e91bd.js"
+  ]
+}
